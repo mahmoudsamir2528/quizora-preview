@@ -1,0 +1,317 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Quizora — مشربية</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F2EBDB;--paper2:#E9DFC9;--card:#FAF4E6;--ink:#10241C;--ink2:#41564A;--mute:#877F6B;--gold:#B08A3E;--gold-l:#DCC68F;--clay:#B4573C;--green:#143A2C;--night:#0F241C;--night2:#163328;--nink:#EFE6D3;--nmute:#8FA096}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-font-smoothing:antialiased}
+body{background:#0b0b0b;font-family:'IBM Plex Sans Arabic',sans-serif;direction:rtl}
+.phone{position:relative;width:390px;height:844px;overflow:hidden;background:var(--paper);color:var(--ink)}
+.num{font-variant-numeric:tabular-nums}
+.am{font-family:Amiri,serif}
+.cham{clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 12px,100% calc(100% - 12px),calc(100% - 12px) 100%,12px 100%,0 calc(100% - 12px),0 12px)}
+.band{position:relative;height:214px;background:var(--paper2);background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'><g fill='none' stroke='%231B4332' stroke-opacity='0.16' stroke-width='1'><circle cx='0' cy='0' r='28'/><circle cx='56' cy='0' r='28'/><circle cx='0' cy='56' r='28'/><circle cx='56' cy='56' r='28'/><circle cx='28' cy='28' r='28'/></g></svg>");background-size:56px 56px;clip-path:polygon(0 0,100% 0,100% 86%,93% 100%,7% 100%,0 86%)}
+.band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(242,235,219,0) 30%,rgba(242,235,219,.92) 100%)}
+.plate{position:absolute;top:38px;left:20px;right:20px;padding:16px 18px;background:rgba(20,58,44,.94);color:#F3EBD8;z-index:2;display:flex;align-items:center;justify-content:space-between}
+.plate .g{font-size:11px;opacity:.75}
+.plate .n{font-family:Amiri,serif;font-size:24px;font-weight:700;line-height:1.2}
+.plate .lv{text-align:left;font-size:10.5px;opacity:.8;line-height:1.6}
+.rail{display:flex;gap:4px;margin:2px 20px 0;position:relative;z-index:3}
+.rail i{flex:1;height:7px;background:rgba(16,36,28,.13);transform:skewX(-18deg)}
+.rail i.f{background:var(--gold)}
+.bchips{display:flex;gap:8px;margin:16px 20px 0}
+.bchip{flex:1;background:var(--card);padding:11px 10px;display:flex;flex-direction:column;gap:2px;border-top:2px solid rgba(176,138,62,.6)}
+.bchip .v{font-family:Amiri,serif;font-size:20px;line-height:1.1}
+.bchip .l{font-size:9.5px;color:var(--mute)}
+.bplay{position:relative;margin:16px 20px 0;width:calc(100% - 40px);height:58px;background:var(--green);color:#F4ECDA;border:0;font-family:'IBM Plex Sans Arabic';font-size:19px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:10px}
+.bplay:after{content:"";position:absolute;top:0;bottom:0;right:0;width:5px;background:var(--gold)}
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 20px 0}
+.btile{background:var(--card);padding:14px 12px;display:flex;flex-direction:column;gap:7px;border-bottom:2px solid rgba(16,36,28,.10)}
+.btile svg{width:19px;height:19px;stroke:var(--clay);fill:none;stroke-width:1.6}
+.btile b{font-size:13px}
+.btile span{font-size:9.5px;color:var(--mute);line-height:1.5}
+.bnav{position:absolute;bottom:0;left:0;right:0;height:70px;background:var(--paper);border-top:1px solid rgba(16,36,28,.16);display:flex;align-items:center;justify-content:space-around}
+.bnav div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10.5px;color:var(--mute)}
+.bnav div.on{color:var(--green);font-weight:600}
+.bnav div.on:before{content:"";width:14px;height:2px;background:var(--gold);margin-bottom:1px}
+.bnav svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.6}
+.dk{background:var(--night);color:var(--nink)}
+.qhead{display:flex;align-items:center;justify-content:space-between;padding:34px 20px 0}
+.qhead .c{font-size:11px;padding:5px 11px;background:rgba(210,174,104,.12);color:var(--gold);border:1px solid rgba(210,174,104,.35)}
+.qhead .k{font-size:10.5px;color:var(--nmute)}
+.diam{display:flex;gap:6px;padding:16px 20px 0}
+.diam i{width:9px;height:9px;background:rgba(239,230,211,.16);transform:rotate(45deg)}
+.diam i.f{background:var(--gold)}
+.diam i.cur{background:transparent;border:1px solid var(--gold);box-shadow:0 0 10px rgba(210,174,104,.6)}
+.bq{position:relative;margin:26px 20px 0;padding:26px 20px;background:var(--night2);overflow:hidden}
+.bq .lat{position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'><g fill='none' stroke='%23D2AE68' stroke-opacity='0.14' stroke-width='1'><circle cx='0' cy='0' r='28'/><circle cx='56' cy='0' r='28'/><circle cx='0' cy='56' r='28'/><circle cx='56' cy='56' r='28'/><circle cx='28' cy='28' r='28'/></g></svg>");background-size:56px 56px;opacity:.5}
+.bq h2{position:relative;font-family:Amiri,serif;font-size:30px;line-height:1.6;text-align:center;font-weight:700}
+.bq .tm{position:relative;display:flex;justify-content:center;margin-bottom:14px}
+.bq .tm div{font-family:Amiri,serif;font-size:16px;color:var(--gold);border:1px solid rgba(210,174,104,.45);padding:2px 12px}
+.ans2{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:18px 20px 0}
+.opt2{background:rgba(239,230,211,.05);border:1px solid rgba(210,174,104,.22);padding:15px 12px;display:flex;align-items:center;gap:9px;font-size:13.5px;min-height:74px}
+.opt2 .lt{width:22px;height:22px;display:grid;place-items:center;font-family:Amiri,serif;font-size:13px;color:var(--gold);background:rgba(210,174,104,.12);flex:none}
+.opt2.sel{border-color:var(--gold);background:rgba(210,174,104,.14)}
+.opt2.sel .lt{background:var(--gold);color:#10241C}
+.life2{display:flex;gap:8px;margin:18px 20px 0}
+.life2 div{flex:1;text-align:center;font-size:10.5px;color:var(--nmute);border:1px solid rgba(239,230,211,.14);padding:8px 0}
+.life2 b{color:var(--gold);font-weight:600}
+.qfoot2{position:absolute;bottom:24px;left:20px;right:20px;display:flex;justify-content:space-between;font-size:11px;color:var(--nmute)}
+.qfoot2 b{font-family:Amiri,serif;font-size:19px;color:var(--gold);font-weight:400}
+.rm{width:200px;height:200px;margin:52px auto 0;position:relative;display:grid;place-items:center}
+.rm .out{position:absolute;inset:0;background:linear-gradient(160deg,rgba(210,174,104,.9),rgba(210,174,104,.25));clip-path:polygon(50.00% 0.00%,63.97% 16.28%,85.36% 14.64%,83.72% 36.03%,100.00% 50.00%,83.72% 63.97%,85.36% 85.36%,63.97% 83.72%,50.00% 100.00%,36.03% 83.72%,14.64% 85.36%,16.28% 63.97%,0.00% 50.00%,16.28% 36.03%,14.64% 14.64%,36.03% 16.28%)}
+.rm .in2{position:absolute;inset:2px;background:var(--night);clip-path:polygon(50.00% 6.00%,62.25% 20.44%,81.11% 18.89%,79.56% 37.75%,94.00% 50.00%,79.56% 62.25%,81.11% 81.11%,62.25% 79.56%,50.00% 94.00%,37.75% 79.56%,18.89% 81.11%,20.44% 62.25%,6.00% 50.00%,20.44% 37.75%,18.89% 18.89%,37.75% 20.44%)}
+.rm .v{position:relative;text-align:center}
+.rm .v .s{font-family:Amiri,serif;font-size:52px;line-height:1;color:var(--nink)}
+.rm .v .u{font-size:10px;color:var(--nmute);margin-top:3px}
+.rttl{text-align:center;font-size:11px;color:var(--nmute);margin-top:26px}
+.rchips{display:flex;gap:9px;margin:20px 20px 0}
+.rchips>div{flex:1;text-align:center;padding:12px 0;border:1px solid rgba(239,230,211,.12);background:rgba(239,230,211,.04)}
+.rchips .v{font-family:Amiri,serif;font-size:22px;color:var(--nink);line-height:1.1}
+.rchips .l{font-size:9.5px;color:var(--nmute);margin-top:3px}
+.rbar{margin:18px 20px 0;font-size:10.5px;color:var(--nmute)}
+.rbar .t{display:flex;justify-content:space-between;margin-bottom:6px}
+.rbar .b{height:6px;background:rgba(239,230,211,.10);position:relative}
+.rbar .b i{position:absolute;right:0;top:0;bottom:0;background:var(--gold)}
+.rbtn{position:absolute;bottom:36px;left:20px;right:20px}
+.rbtn .p{width:100%;height:56px;background:var(--gold);color:#10241C;border:0;font-family:'IBM Plex Sans Arabic';font-size:18px;font-weight:700}
+.rbtn .g{width:100%;height:44px;margin-top:9px;background:transparent;color:var(--nmute);border:1px solid rgba(239,230,211,.18);font-family:'IBM Plex Sans Arabic';font-size:13px}
+.lbhead{padding:34px 20px 0;display:flex;align-items:baseline;justify-content:space-between}
+.lbhead h1{font-family:Amiri,serif;font-size:26px}
+.lbhead span{font-size:10.5px;color:var(--mute)}
+.btabs{display:flex;gap:6px;margin:16px 20px 0}
+.btabs div{flex:1;text-align:center;font-size:11px;padding:9px 0;background:var(--card);color:var(--ink2)}
+.btabs div.on{background:var(--green);color:#F3EBD8;font-weight:600}
+.lbrow2{display:flex;align-items:center;gap:11px;padding:13px 14px;border-bottom:1px solid rgba(16,36,28,.10)}
+.lbrow2 .rk{width:24px;height:24px;display:grid;place-items:center;transform:rotate(45deg);border:1px solid rgba(176,138,62,.5);flex:none}
+.lbrow2 .rk span{transform:rotate(-45deg);font-family:Amiri,serif;font-size:12px;color:var(--gold)}
+.lbrow2 .nm{flex:1;font-size:13px}
+.lbrow2 .sc{font-family:Amiri,serif;font-size:17px}
+.lbrow2.me{background:rgba(20,58,44,.07)}
+.lbrow2.me .nm{font-weight:600}
+.you{font-size:9px;background:var(--green);color:#F3EBD8;padding:1px 6px;margin-right:6px}
+.lbnote{margin:14px 20px 0;font-size:10px;color:var(--mute);text-align:center}
+
+.breward{display:flex;align-items:center;justify-content:space-between;margin:14px 20px 0;padding:11px 14px;background:var(--card);border-right:3px solid var(--gold)}
+.breward b{display:block;font-size:12.5px}.breward span{font-size:10px;color:var(--mute)}
+.breward button{background:var(--green);color:#F3EBD8;border:0;font-family:'IBM Plex Sans Arabic';font-size:11.5px;padding:6px 14px}
+.blast{text-align:center;font-size:11px;color:var(--mute);margin:14px 0 0}
+.bfoot{position:absolute;bottom:84px;left:20px;right:20px;font-size:10px;color:var(--mute);line-height:1.7;border-right:2px solid rgba(176,138,62,.4);padding-right:8px}
+.bgrid{margin-top:12px}
+.btile{padding:12px}
+
+
+html,body{margin:0;padding:0;background:#0A0A0A;overflow:hidden;height:100%}
+#wrap{position:fixed;inset:0;display:grid;place-items:center;background:#0A0A0A}
+#stage{width:390px;height:844px;position:relative;overflow:hidden;background:var(--paper);transform-origin:center center}
+.scr{position:absolute;inset:0;display:none;background:var(--paper);color:var(--ink);overflow:hidden}
+.scr.on{display:block}
+.scr.dkscr{background:var(--night);color:var(--nink)}
+#ovl{position:absolute;inset:0;display:none;z-index:50;background:var(--paper)}
+/* animated overrides */
+.btabs{position:relative;overflow:hidden}
+.btabs .pill{position:absolute;top:0;bottom:0;background:var(--green);z-index:0;will-change:transform}
+.btabs div{position:relative;z-index:1}
+.btabs div.on{background:transparent}
+.opt2,.btile,.bq,.rm,.bplay,.bchip,.brow,.crow,.hero,.rchips>div,.lbrow2,.rbtn,.bgrid,.bchips,.diam i,.rail i{will-change:transform,opacity}
+#hint{display:none;position:absolute;bottom:18px;left:50%;transform:translateX(-50%);z-index:60;font:11px/1.6 'IBM Plex Sans Arabic',sans-serif;color:#EFE6D3;background:rgba(11,26,21,.82);border:1px solid rgba(210,174,104,.35);padding:7px 14px;border-radius:999px;transition:opacity .5s;pointer-events:none;white-space:nowrap}
+</style></head>
+<body><div id="wrap"><div id="stage">
+<section id="home" class="scr on">
+<div class="band"></div>
+<div class="plate cham"><div><div class="g">مساء الخير</div><div class="n">محمود عامر</div></div><div class="lv">المستوى ٤<br><span class="num">١٨٠ / ٣٠٠</span> خبرة</div></div>
+<div class="rail"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="bchips">
+  <div class="bchip cham"><div class="v num">١٤٠</div><div class="l">عملة</div></div>
+  <div class="bchip cham"><div class="v num">٦</div><div class="l">أيام متواصلة</div></div>
+  <div class="bchip cham"><div class="v num">٢</div><div class="l">ترتيبك الأسبوعي</div></div>
+</div>
+<div class="breward cham"><div><b>مكافأة يومية</b><span>١٠ عملات النهاردة</span></div><button>استلم</button></div>
+<button class="bplay cham">واصل اللعب <svg viewBox="0 0 12 14" style="width:12px;height:14px;fill:#DCC68F"><path d="M1 1l10 6-10 6z"/></svg></button>
+<p class="blast">آخر مرة جبت ٧ من ١٠ · تقدر أحسن؟</p>
+<div class="bgrid">
+  <div class="btile cham"><svg viewBox='0 0 24 24'><rect x='3' y='5' width='18' height='16' rx='2'/><path d='M3 10h18M8 3v4M16 3v4'/></svg><b>التحدي اليومي</b><span>نفس الأسئلة للجميع · مكافأة مضاعفة</span></div>
+  <div class="btile cham"><svg viewBox='0 0 24 24'><path d='M4 7h4l8 10h4M4 17h4l2-2.5M20 7h-4l-2 2.5M18 5l2 2-2 2M18 15l2 2-2 2'/></svg><b>التحدي المختلط</b><span>١٠ أسئلة من كل الفئات</span></div>
+  <div class="btile cham"><svg viewBox='0 0 24 24'><circle cx='9' cy='8' r='3'/><path d='M3 20c0-3.3 2.7-5 6-5s6 1.7 6 5M17 11a3 3 0 100-6M21 20c0-2.5-1.4-4-4-4.4'/></svg><b>غرف اللعب</b><span>٢–٨ لاعبين بكود واحد</span></div>
+  <div class="btile cham"><svg viewBox='0 0 24 24'><path d='M5 20V10M12 20V4M19 20v-7'/></svg><b>الترتيب</b><span>يومي وأسبوعي وكل الأوقات</span></div>
+</div>
+<div class="bfoot">تلاعب كضيف. تقدمك محفوظ على جهازك، ويمكنك إنشاء حساب لاحقاً.</div>
+<div class="bnav"><div class="on"><svg viewBox='0 0 24 24'><path d='M4 11l8-7 8 7v9a1 1 0 01-1 1h-5v-6H10v6H5a1 1 0 01-1-1z'/></svg><span>الرئيسية</span></div><div><svg viewBox='0 0 24 24'><path d='M4 5h5l3 5-3 5H4l3-5zM13 4h5l3 6-3 6h-5l3-6z'/></svg><span>العب</span></div><div><svg viewBox='0 0 24 24'><path d='M5 20V10M12 20V4M19 20v-7'/></svg><span>الترتيب</span></div><div><svg viewBox='0 0 24 24'><circle cx='12' cy='8' r='4'/><path d='M4 21c0-4 3.6-6 8-6s8 2 8 6'/></svg><span>حسابي</span></div></div>
+</section>
+<section id="q" class="scr dkscr">
+<div class="dk qhead"><div class="c cham">معلومات عامة</div><div class="k">سؤال ٤ من ١٠</div></div>
+<div class="diam"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="cur"></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="bq cham"><div class="lat"></div><div class="tm"><div class="num">١٨ ث</div></div><h2>ما أطول سورة في القرآن الكريم؟</h2></div>
+<div class="ans2">
+  <div class="opt2 sel cham"><div class="lt">أ</div> سورة البقرة</div>
+  <div class="opt2 cham"><div class="lt">ب</div> سورة آل عمران</div>
+  <div class="opt2 cham"><div class="lt">ج</div> سورة النساء</div>
+  <div class="opt2 cham"><div class="lt">د</div> سورة الكهف</div>
+</div>
+<div class="life2"><div>٥٠:٥٠ · <b class="num">٣٠</b></div><div>+١٠ ث · <b class="num">٣٠</b></div><div>تخطي · <b class="num">٤٠</b></div></div>
+<div class="bstrip"><span>سلسلة <b class="num">٦</b> أيام</span><span>عملات <b class="num">١٤٠</b></span></div>
+<div class="qfoot2"><span>النقاط</span><b class="num">٢٤٠</b></div>
+</section>
+<section id="res" class="scr dkscr">
+<div class="rm"><div class="out"></div><div class="in2"></div><div class="v"><div class="s num">٨٦٤</div><div class="u">نقطة</div></div></div>
+<div class="rttl">انتهت الجولة · ٧ من ١٠</div>
+<div class="rchips">
+  <div><div class="v num">٧</div><div class="l">صحيحة</div></div>
+  <div><div class="v num">٣</div><div class="l">خاطئة</div></div>
+  <div><div class="v num">٢٫٤</div><div class="l">أسرع إجابة</div></div>
+</div>
+<div class="rbar"><div class="t"><span>أفضل من ٦٨٪ من اللاعبين</span><span class="num">خبرة ٩٠ · عملة ١٨</span></div><div class="b"><i style="width:68%"></i></div></div>
+<div class="rbest"><span>أفضل جولة لك</span><span class="num">١٢٤٠ نقطة</span></div>
+<div class="rxtra"><div>خبرة <b class="num">٩٠</b></div><div>عملة <b class="num">١٨</b></div></div>
+<div class="rreview">راجع الإجابات الغلط (٣)</div>
+<div class="rbtn"><button class="p cham">العب تاني</button><button class="g cham">الرئيسية</button></div>
+</section>
+<section id="rank" class="scr">
+<div class="lbhead"><h1>الترتيب</h1><span>كل الأوقات</span></div>
+<div class="btabs"><span class="pill"></span><div class="cham">اليوم</div><div class="cham">الأسبوع</div><div class="on cham">كل الأوقات</div></div>
+<div style="margin:16px 20px 0;border-top:1px solid rgba(16,36,28,.14)"><div class="lbrow2 "><div class="rk"><span>١</span></div><div class="nm">esraa </div><div class="sc num">٧٤٩٦٨</div></div><div class="lbrow2 me"><div class="rk"><span>٢</span></div><div class="nm">محمود عامر <span class="you">أنت</span></div><div class="sc num">٥٤٧٩٥</div></div><div class="lbrow2 "><div class="rk"><span>٣</span></div><div class="nm">Salwa Afifi </div><div class="sc num">١٣٨٦٧</div></div><div class="lbrow2 "><div class="rk"><span>٤</span></div><div class="nm">Mohamed Samir </div><div class="sc num">٢٠٧٥</div></div><div class="lbrow2 "><div class="rk"><span>٥</span></div><div class="nm">Mostafa mousa </div><div class="sc num">١١٠٢</div></div><div class="lbrow2 "><div class="rk"><span>٦</span></div><div class="nm">QA سكور </div><div class="sc num">١٤٨</div></div></div>
+<div class="lbnote">الترتيب بيتجدد كل يوم اثنين ١٢ بالليل</div>
+<div class="bnav"><div><svg viewBox='0 0 24 24'><path d='M4 11l8-7 8 7v9a1 1 0 01-1 1h-5v-6H10v6H5a1 1 0 01-1-1z'/></svg><span>الرئيسية</span></div><div><svg viewBox='0 0 24 24'><path d='M4 5h5l3 5-3 5H4l3-5zM13 4h5l3 6-3 6h-5l3-6z'/></svg><span>العب</span></div><div class="on"><svg viewBox='0 0 24 24'><path d='M5 20V10M12 20V4M19 20v-7'/></svg><span>الترتيب</span></div><div><svg viewBox='0 0 24 24'><circle cx='12' cy='8' r='4'/><path d='M4 21c0-4 3.6-6 8-6s8 2 8 6'/></svg><span>حسابي</span></div></div>
+</section>
+<div id="ovl"></div>
+<div id="hint">معاينة تصميم — المس الشاشة ولف بنفسك</div>
+</div></div>
+<script>
+const E={out:t=>1-Math.pow(1-t,3),back:t=>{const c=1.70158,c3=c+1;return 1+c3*Math.pow(t-1,3)+c*Math.pow(t-1,2)},quint:t=>1-Math.pow(1-t,5),inOut:t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
+const pr=(t,s,d)=>d<=0?(t>=s?1:0):Math.max(0,Math.min(1,(t-s)/d));
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const stage=$('#stage'), ovl=$('#ovl');
+const scrEl={home:$('#home'),q:$('#q'),res:$('#res'),rank:$('#rank')};
+const BG={home:'#F2EBDB',q:'#0F241C',res:'#0F241C',rank:'#F2EBDB'};
+const S={screen:null,start:0,wipe:null,ans:null};
+const WIPE=.45;
+let manual=false, idx=0, V=0;
+const STEPS=[
+ {t:0,fn:()=>show('home',0)},
+ {t:1.85,fn:()=>wipeTo('q',1.85)},
+ {t:3.35,fn:()=>{S.ans=3.35}},
+ {t:4.25,fn:()=>wipeTo('res',4.25)},
+ {t:6.05,fn:()=>wipeTo('rank',6.05)}
+];
+const END=7.6;
+function show(id,at){ S.screen=id; S.start=at; S.wipe=null; ovl.style.display='none'; for(const k in scrEl) scrEl[k].classList.toggle('on',k===id); }
+function wipeTo(id,at){ if(S.screen===id) return; S.wipe={to:id,at}; ovl.style.background=BG[id]; ovl.style.display='block'; }
+function update(v){
+  V=v;
+  if(!manual){ while(idx<STEPS.length && STEPS[idx].t<=v+1e-6){ STEPS[idx].fn(); idx++; } }
+  if(S.wipe && v>=S.wipe.at+WIPE){ const t=S.wipe.to; const st=S.wipe.at+WIPE; S.screen=t; S.start=st; S.wipe=null; ovl.style.display='none'; for(const k in scrEl) scrEl[k].classList.toggle('on',k===t); }
+  if(S.wipe){ const p=pr(v,S.wipe.at,WIPE), r=560*E.out(p); ovl.style.clipPath='circle('+r+'px at 50% 42%)'; }
+  if(S.screen) draw(S.screen, v-S.start, v);
+}
+function draw(id,lt,v){
+  if(id==='home') drawHome(lt);
+  else if(id==='q') drawQ(lt);
+  else if(id==='res') drawRes(lt);
+  else drawRank(lt);
+}
+function set(el,o){ if(o.op!=null) el.style.opacity=o.op; if(o.tr) el.style.transform=o.tr; if(o.extra) o.extra(el); }
+/* ---------- home ---------- */
+function drawHome(t){
+  const H=scrEl.home;
+  const plate=$('.plate',H), p=pr(t,0,.38);
+  plate.style.opacity=p; plate.style.transform='translateY('+(-10*(1-E.out(p)))+'px)';
+  $$('.rail i',H).forEach((el,i)=>{ const q=pr(t,.28+i*.055,.14); el.style.background=q>=1?'var(--gold)':'rgba(16,36,28,.13)'; el.style.transform='skewX(-18deg) scaleY('+(1+0.5*Math.sin(q*Math.PI))+')'; });
+  $$('.bchips>div',H).forEach((el,i)=>{ const q=pr(t,.52+i*.06,.32), e=E.out(q); el.style.opacity=q; el.style.transform='translateY('+(12*(1-e))+'px)'; });
+  const rw=$('.breward',H), qr=pr(t,.7,.3); rw.style.opacity=qr; rw.style.transform='translateX('+(14*(1-E.out(qr)))+'px)';
+  const pb=$('.bplay',H), qp=pr(t,.8,.34), ep=E.back(qp); pb.style.opacity=qp; pb.style.transform='scale('+(0.96+0.04*ep)+')';
+  const bl=$('.blast',H), qb=pr(t,.9,.3); bl.style.opacity=qb;
+  $$('.btile',H).forEach((el,i)=>{ const q=pr(t,.96+i*.045,.34), e=E.out(q); el.style.opacity=q; el.style.transform='perspective(700px) rotateX('+(90*(1-e))+'deg)'; });
+  const ft=$('.bfoot',H), qf=pr(t,1.24,.3); ft.style.opacity=qf;
+  const nv=$('.bnav',H), qn=pr(t,1.3,.32), en=E.out(qn); nv.style.opacity=qn; nv.style.transform='translateY('+(8*(1-en))+'px)';
+}
+/* ---------- question ---------- */
+function drawQ(t){
+  const H=scrEl.q;
+  const hd=$('.qhead',H), qh=pr(t,.04,.3); hd.style.opacity=qh;
+  $$('.diam i',H).forEach((el,i)=>{ if(i<4){ const q=pr(t,.14+i*.05,.16); el.style.opacity=q; el.style.transform='rotate(45deg) scale('+(0.4+0.6*E.back(q))+')'; } else if(i===4){ const s=1+0.07*Math.sin(t*5); el.style.transform='rotate(45deg) scale('+s+')'; } });
+  const bq=$('.bq',H), qb=pr(t,.28,.34), eb=E.out(qb); bq.style.opacity=qb; bq.style.transform='scale('+(0.96+0.04*eb)+')';
+  $$('.opt2',H).forEach((el,i)=>{ const q=pr(t,.48+i*.06,.3), e=E.out(q); el.style.opacity=q; el.style.transform='translateY('+(14*(1-e))+'px)'; });
+  const lf=$('.life2',H), ql=pr(t,.76,.3); lf.style.opacity=ql;
+  const st=$('.bstrip',H), qs=pr(t,.84,.3); st.style.opacity=qs;
+  const ft=$('.qfoot2',H), qf2=pr(t,.9,.3); ft.style.opacity=qf2;
+  if(S.ans!=null){
+    const p=pr(t,S.ans,.24), e=E.back(p);
+    $$('.opt2',H).forEach((el,i)=>{
+      if(i===0){ el.style.transform='translateY(0) scale('+(1+0.03*e)+')'; el.style.borderColor='rgba(210,174,104,'+(0.22+0.78*p)+')'; el.style.background='rgba(210,174,104,'+(0.05+0.09*p)+')'; el.style.boxShadow='0 0 '+(34*p)+'px -6px rgba(210,174,104,'+(0.75*p)+')'; const lt=$('.lt',el); lt.style.background='rgba(210,174,104,'+p+')'; lt.style.color='#10241C'; }
+      else { el.style.opacity=1-0.45*p; }
+    });
+  }
+}
+/* ---------- result ---------- */
+function drawRes(t){
+  const H=scrEl.res;
+  const rm=$('.rm',H), p=pr(t,.04,.42), eb=E.back(p), eo=E.out(p);
+  const spin=Math.max(0,t-.5)*9;
+  rm.style.opacity=Math.min(1,p*2);
+  rm.style.transform='scale('+(0.7+0.3*eb)+')';
+  const rot='rotate('+(-90*(1-eo)+spin)+'deg)';
+  $$('.rm .out,.rm .in2',H).forEach(el=>{el.style.transform=rot;});
+  const tt=$('.rttl',H), qt=pr(t,.36,.3); tt.style.opacity=qt;
+  $$('.rchips>div',H).forEach((el,i)=>{ const q=pr(t,.46+i*.06,.3), e=E.out(q); el.style.opacity=q; el.style.transform='translateY('+(10*(1-e))+'px)'; });
+  const rb=$('.rbest',H), qb=pr(t,.68,.3); rb.style.opacity=qb;
+  const bar=$('.rbar',H), qbar=pr(t,.78,.3); bar.style.opacity=qbar;
+  const fill=$('.rbar .b i',H); fill.style.width=(68*E.out(pr(t,.86,.4)))+'%';
+  const rx=$('.rxtra',H), qx=pr(t,.92,.3); rx.style.opacity=qx;
+  const rv=$('.rreview',H), qv=pr(t,1.0,.3); rv.style.opacity=qv;
+  const bt=$('.rbtn',H), qbt=pr(t,1.08,.32), ebt=E.out(qbt); bt.style.opacity=qbt; bt.style.transform='translateY('+(10*(1-ebt))+'px)';
+}
+/* ---------- ranking ---------- */
+let pillInit=false;
+function drawRank(t){
+  const H=scrEl.rank;
+  const hd=$('.lbhead',H), qh=pr(t,.04,.3); hd.style.opacity=qh;
+  const tb=$('.btabs',H), qt=pr(t,.1,.26); tb.style.opacity=qt;
+  const pill=$('.btabs .pill',H), tabs=$$('.btabs div',H);
+  const w=tabs[0].getBoundingClientRect().width, gap=6;
+  pill.style.width=w+'px'; pill.style.right='0px';
+  const pp=pr(t,.16,.28);
+  pill.style.transform='translateX('+(-(2*(w+gap))*E.inOut(pp))+'px)';
+  const hero=$('.hero',H), qh2=pr(t,.3,.34), eh=E.out(qh2); hero.style.opacity=qh2; hero.style.transform='translateY('+(12*(1-eh))+'px) scale('+(0.98+0.02*eh)+')';
+  $$('.crow',H).forEach((el,i)=>{ const q=pr(t,.44+i*.06,.3), e=E.out(q); el.style.opacity=q; el.style.transform='translateY('+(16*(1-e))+'px)'; });
+  const em=$('.cempty',H), qe=pr(t,.66,.3); em.style.opacity=qe;
+  const nv=$('.cnav',H), qn=pr(t,.76,.3); nv.style.opacity=qn;
+}
+/* ---------- driver ---------- */
+const params=new URLSearchParams(location.search);
+const seekT=params.get('t');
+const hint=$('#hint');
+if(seekT!==null){ update(parseFloat(seekT)); }
+else {
+  const t0=performance.now();
+  let last=0;
+  function loop(now){
+    let v=(now-t0)/1000;
+    if(!manual && v>END+1.2){ idx=0; S.screen=null; S.ans=null; S.wipe=null; t0=performance.now(); v=0; }
+    update(v);
+    if(v>3.2 && hint) hint.style.opacity='0';
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+  hint.style.display='block';
+  const stopAuto=()=>{ manual=true; if(hint){hint.style.opacity='0';} };
+  document.addEventListener('pointerdown',()=>{ stopAuto(); }, true);
+  // tap targets
+  const go=id=>{ stopAuto(); if(S.screen!==id){ wipeTo(id,V); } };
+  $('#home .bplay').addEventListener('click',()=>go('q'));
+  $$('#home .btile')[0].addEventListener('click',()=>go('q'));
+  $$('#home .btile')[2].addEventListener('click',()=>go('q'));
+  $$('#home .btile')[3].addEventListener('click',()=>go('rank'));
+  $$('#q .opt2').forEach(o=>o.addEventListener('click',()=>{ stopAuto(); S.ans=V; }));
+  $('#q .qfoot2').addEventListener('click',()=>go('res'));
+  $('#res .rbtn .p').addEventListener('click',()=>{ stopAuto(); show('q',V); S.ans=null; });
+  $('#res .rbtn .g').addEventListener('click',()=>go('home'));
+  $$('#rank .cnav div').forEach((d,i)=>d.addEventListener('click',()=>go(['home','q','rank','home'][i])));
+  $$('#home .bnav div').forEach((d,i)=>d.addEventListener('click',()=>go(['home','q','rank','home'][i])));
+}
+function fit(){
+  const s=Math.min(window.innerWidth/390, window.innerHeight/844);
+  stage.style.transform='scale('+s+')';
+}
+window.addEventListener('resize',fit); fit();
+</script></body></html>
